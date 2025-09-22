@@ -1,0 +1,31 @@
+[2.538s] Invoking command in '/home/lkpi/ros2_ws/src/arduino_bridge': PYTHONPATH=/home/lkpi/ros2_ws/build/arduino_bridge/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lkpi/ros2_ws/install/arduino_bridge/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/arduino_bridge build --build-base /home/lkpi/ros2_ws/build/arduino_bridge/build install --record /home/lkpi/ros2_ws/build/arduino_bridge/install.log --single-version-externally-managed install_data
+[3.495s] running egg_info
+[3.498s] writing ../../build/arduino_bridge/arduino_bridge.egg-info/PKG-INFO
+[3.499s] writing dependency_links to ../../build/arduino_bridge/arduino_bridge.egg-info/dependency_links.txt
+[3.500s] writing entry points to ../../build/arduino_bridge/arduino_bridge.egg-info/entry_points.txt
+[3.501s] writing requirements to ../../build/arduino_bridge/arduino_bridge.egg-info/requires.txt
+[3.502s] writing top-level names to ../../build/arduino_bridge/arduino_bridge.egg-info/top_level.txt
+[3.509s] reading manifest file '../../build/arduino_bridge/arduino_bridge.egg-info/SOURCES.txt'
+[3.514s] writing manifest file '../../build/arduino_bridge/arduino_bridge.egg-info/SOURCES.txt'
+[3.515s] running build
+[3.515s] running build_py
+[3.517s] running install
+[3.518s] running install_lib
+[3.524s] running install_data
+[3.525s] creating /home/lkpi/ros2_ws/install/arduino_bridge/share/arduino_bridge/launch
+[3.526s] copying launch/desktop.launch.py -> /home/lkpi/ros2_ws/install/arduino_bridge/share/arduino_bridge/launch
+[3.526s] copying launch/robot.launch.py -> /home/lkpi/ros2_ws/install/arduino_bridge/share/arduino_bridge/launch
+[3.527s] creating /home/lkpi/ros2_ws/install/arduino_bridge/share/arduino_bridge/models
+[3.528s] creating /home/lkpi/ros2_ws/install/arduino_bridge/share/arduino_bridge/models/my_robot
+[3.528s] copying models/my_robot/model.sdf -> /home/lkpi/ros2_ws/install/arduino_bridge/share/arduino_bridge/models/my_robot
+[3.529s] copying models/my_robot/model.config -> /home/lkpi/ros2_ws/install/arduino_bridge/share/arduino_bridge/models/my_robot
+[3.529s] creating /home/lkpi/ros2_ws/install/arduino_bridge/share/arduino_bridge/worlds
+[3.530s] copying worlds/empty_world.world -> /home/lkpi/ros2_ws/install/arduino_bridge/share/arduino_bridge/worlds
+[3.531s] creating /home/lkpi/ros2_ws/install/arduino_bridge/share/arduino_bridge/rviz
+[3.531s] running install_egg_info
+[3.538s] removing '/home/lkpi/ros2_ws/install/arduino_bridge/lib/python3.10/site-packages/arduino_bridge-0.0.0-py3.10.egg-info' (and everything under it)
+[3.539s] Copying ../../build/arduino_bridge/arduino_bridge.egg-info to /home/lkpi/ros2_ws/install/arduino_bridge/lib/python3.10/site-packages/arduino_bridge-0.0.0-py3.10.egg-info
+[3.546s] running install_scripts
+[3.623s] Installing serial_bridge script to /home/lkpi/ros2_ws/install/arduino_bridge/lib/arduino_bridge
+[3.625s] writing list of installed files to '/home/lkpi/ros2_ws/build/arduino_bridge/install.log'
+[3.740s] Invoked command in '/home/lkpi/ros2_ws/src/arduino_bridge' returned '0': PYTHONPATH=/home/lkpi/ros2_ws/build/arduino_bridge/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lkpi/ros2_ws/install/arduino_bridge/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/arduino_bridge build --build-base /home/lkpi/ros2_ws/build/arduino_bridge/build install --record /home/lkpi/ros2_ws/build/arduino_bridge/install.log --single-version-externally-managed install_data
