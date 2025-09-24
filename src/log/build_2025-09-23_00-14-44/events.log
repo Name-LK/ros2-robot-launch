@@ -1,0 +1,4 @@
+[0.000000] (-) TimerEvent: {}
+[0.000308] (-) JobUnselected: {'identifier': 'arduino_bridge'}
+[0.000412] (-) JobUnselected: {'identifier': 'articubot_one'}
+[0.000440] (-) EventReactorShutdown: {}

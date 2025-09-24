@@ -1,11 +1,11 @@
 Metadata-Version: 2.1
 Name: arduino-bridge
 Version: 0.0.0
-Summary: TODO: Package description
+Summary: Pacote para conectar ROS 2 a um robô com Arduino e seu gêmeo digital.
 Home-page: UNKNOWN
-Maintainer: your_name
-Maintainer-email: your_email@todo.todo
-License: TODO: License declaration
+Maintainer: seu_nome
+Maintainer-email: seu@email.com
+License: Apache License 2.0
 Platform: UNKNOWN
 
 UNKNOWN
